@@ -1,5 +1,3 @@
-# Installation
-
 ## Dependencies
 
 - Cryptographic library: Botan (≥2.0.0, recommended ≥2.6.0) or OpenSSL (≥1.0.0)
