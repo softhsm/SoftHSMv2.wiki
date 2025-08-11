@@ -20,7 +20,7 @@ SoftHSMv2 is a software implementation of a cryptographic store accessible throu
 
 - [GitHub Issues](https://github.com/softhsm/SoftHSMv2/issues) for bug reports and feature requests
 - [Releases](https://github.com/softhsm/SoftHSMv2/releases) for changelogs and downloads
-- [Contributing](./Contributing.md) for guidelines on how to help improve SoftHSMv2
+- [Contributing](./Contributing) for guidelines on how to help improve SoftHSMv2
 
 ---
 
