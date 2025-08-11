@@ -1,5 +1,3 @@
-# Usage
-
 ## Initializing Tokens
 
 To initialize a new token:
