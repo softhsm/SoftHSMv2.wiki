@@ -1,5 +1,3 @@
-# Configuration
-
 ## Configuration File
 
 The default configuration file is located at:
