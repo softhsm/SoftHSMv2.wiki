@@ -1,5 +1,3 @@
-# Backup and Logging
-
 ## Backup
 
 All tokens and their objects are stored in the directory specified by `softhsm2.conf`. To back up your tokens, simply copy this directory to a safe location.
